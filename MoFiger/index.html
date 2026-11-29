@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-    <link rel="icon" type="image/jpeg" href="MoFiger.png" />
+    <link rel="icon" type="image/png" href="MoFiger.png" />
     <title>马卡龙 - MoFiger</title>
     <meta name="description" content="MoFiger——一款集合了Melorce资源列表、MSUT文件库及DSL工具、图芯工具的APP!" />
     <script src="https://cdn.tailwindcss.com"></script>
@@ -17,7 +17,6 @@
                         'brand-cyan': '#00cec9',
                         'brand-light': '#9c88ff',
                         'footer-bg': '#f8f9ff',
-                        'counter-bg': '#f0eaff',
                     },
                     fontFamily: {
                         sans: ['Open Sans', 'Poppins', 'sans-serif'],
@@ -51,7 +50,7 @@
             padding: 2rem;
             max-width: 400px;
             width: 90%;
-            box-shadow: 8px 8px 0 rgba(0,0,0,0.2);
+            box-shadow: 4px 4px 0px 0px #5a4bd6;
         }
     </style>
 </head>
@@ -82,7 +81,7 @@
                 <img src="MF.png" alt="MF" class="h-6 w-auto inline-block">
             </div>
             <div class="flex lg:flex-1 lg:justify-end gap-x-4">
-                <a href="http://mgw.os.kg/" target="_blank" rel="noopener noreferrer" class="btn-hard bg-brand-dark text-white font-mono uppercase !px-3 !py-1 text-xs shadow-[2px_2px_0px_0px_#00cec9] active:shadow-none">
+                <a href="../" class="btn-hard bg-brand-dark text-white font-mono uppercase !px-3 !py-1 text-xs shadow-[2px_2px_0px_0px_#00cec9] active:shadow-none">
                     访问MG官网
                 </a>
             </div>
@@ -94,7 +93,7 @@
             <div class="relative mx-auto max-w-4xl py-16 sm:py-20 lg:py-24 text-center">
                 <div class="mb-8 flex justify-center" data-aos="fade-down">
                     <div class="border-2 border-gray-900 bg-white px-4 py-1.5 text-sm font-mono font-bold text-gray-700 hard-shadow-sm uppercase tracking-wide">
-                        MoFiger2026.11.21
+                        <span class="text-brand-primary">M</span>el<span class="text-brand-primary">o</span>rce <span class="text-brand-primary">Fi</span>le mana<span class="text-brand-primary">ger</span>
                     </div>
                 </div>
                 <h1 class="text-4xl font-black tracking-tight text-gray-900 sm:text-6xl font-orbitron uppercase" data-aos="fade-up">
@@ -103,10 +102,13 @@
                 <p class="mt-8 text-lg font-medium text-gray-700 sm:text-xl leading-8 max-w-2xl mx-auto border-l-4 border-brand-cyan pl-6 text-left bg-white p-6 hard-shadow-brand" data-aos="fade-up" data-aos-delay="100">
                     <span>MoFiger——一款集合了Melorce资源列表、MSUT文件库及DSL工具、图芯工具等的APP!</span>
                 </p>
-                <div class="mt-12 flex items-center justify-center gap-x-6" data-aos="fade-up" data-aos-delay="200">
+                <div class="mt-12 flex flex-col items-center gap-y-6" data-aos="fade-up" data-aos-delay="200">
                     <button onclick="openDownloadModal()" class="btn-hard bg-brand-dark text-white hover:bg-brand-dark/90 text-center">
                         <i class="fas fa-download mr-2"></i> <span>下载MoFiger</span>
                     </button>
+                    <a href="/mf" class="btn-hard bg-brand-cyan text-white hover:bg-brand-cyan/90 text-center">
+                        <i class="fas fa-bullhorn mr-2"></i> <span>公告与活动</span>
+                    </a>
                 </div>
             </div>
         </section>
