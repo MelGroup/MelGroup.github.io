@@ -1,1 +1,152 @@
-index.html
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <link rel="icon" type="image/png" href="BEAN.png" />
+    <title>豆子开发组 - BEAN Dev Team</title>
+    <meta name="description" content="豆子开发组是在2027年建立的《Melon Sandbox》相关内容开发组，专注于相关内容开发!" />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'brand-dark': '#002e7a',
+                        'brand-primary': '#0047bb',
+                        'brand-cyan': '#10b4e6',
+                        'brand-light': '#4b8bf5',
+                        'footer-bg': '#f8f9ff',
+                        'counter-bg': '#f2f7ff',
+                    },
+                    fontFamily: {
+                        sans: ['Open Sans', 'Poppins', 'sans-serif'],
+                        mono: ['ui-monospace', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', 'Liberation Mono', 'Courier New', 'monospace'],
+                        orbitron: ['Orbitron', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Poppins:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body class="overflow-x-hidden bg-white text-gray-900 font-sans selection:bg-brand-light selection:text-gray-900">
+
+    <header class="site-header">
+        <div class="header-inner">
+            <div class="brand">
+                <span class="brand-text">豆子开发组_BDT</span>
+                <img class="brand-mark" src="B.png" alt="BDT 标记">
+            </div>
+            <div class="header-meta" aria-hidden="true">
+                <span class="dot-live"></span>
+                <span class="header-meta-text">EST. 2027</span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="about" class="relative isolate px-6 lg:px-8 bg-gray-50 background-pattern border-b-2 border-gray-900">
+            <div class="relative mx-auto max-w-4xl py-16 sm:py-20 lg:py-24 text-center">
+                <div class="mb-8 flex justify-center" data-aos="fade-down">
+                    <div class="border-2 border-gray-900 bg-white px-4 py-1.5 text-sm font-mono font-bold text-gray-700 hard-shadow-sm uppercase tracking-wide">
+                        成立于2027年1月1日 0:00
+                    </div>
+                </div>
+                <h1 class="hero-title" id="heroTitle">
+                    <span class="sr-only">《MELON SANDBOX》相关内容开发组</span>
+                    <span class="hero-title-line" aria-hidden="true">《MELON SANDBOX》</span>
+                    <span class="hero-title-line hero-title-line--cn" aria-hidden="true">相关内容开发组</span>
+                </h1>
+                <p class="mt-8 text-lg font-medium text-gray-700 sm:text-xl leading-8 max-w-2xl mx-auto border-l-4 border-brand-cyan pl-6 text-left bg-white p-6 hard-shadow-brand" data-aos="fade-up" data-aos-delay="100">
+                    <span>豆子开发组是在2027年建立的《Melon Sandbox》相关内容开发组，专注于相关内容开发!</span>
+                </p>
+            </div>
+        </section>
+
+        <section id="services" class="bg-white py-24 sm:py-32 border-b-2 border-gray-900">
+            <div class="mx-auto max-w-7xl px-6 lg:px-8">
+                <div class="mx-auto max-w-2xl text-center mb-16" data-aos="fade-up">
+                    <h2 class="text-xs font-mono font-bold uppercase tracking-widest text-brand-cyan">[ BEAN Dev Team ]</h2>
+                    <p class="mt-2 text-4xl font-black tracking-tight text-gray-900 sm:text-5xl font-orbitron">服务</p>
+                    <div class="h-1.5 w-20 bg-gray-900 mx-auto mt-6"></div>
+                </div>
+
+                <div class="max-w-sm mx-auto">
+                    <div class="product-card flex flex-col h-full" data-aos="fade-up" data-aos-delay="100">
+                        <div class="flex items-center gap-x-4 mb-4">
+                            <div class="border-2 border-gray-900 p-3 bg-blue-50 text-brand-dark hard-shadow-sm">
+                                <i class="fas fa-bullhorn text-3xl"></i>
+                            </div>
+                            <h3 class="text-2xl font-black tracking-tighter text-gray-900 font-orbitron">Cake</h3>
+                        </div>
+                        <p class="text-sm font-bold text-gray-400 mb-2 uppercase tracking-wide">《Melon Sandbox》内容宣传平台</p>
+                        <div class="flex flex-wrap gap-2 mb-6 text-xs font-bold text-brand-primary">
+                            <span class="bg-blue-50 border border-blue-200 px-3 py-1">内容宣传</span>
+                        </div>
+                        <div class="btn-hard bg-white text-gray-900 text-center mt-auto cursor-default select-none">
+                            <span>暂未上线</span> <i class="fas fa-hourglass-half ml-2 text-brand-primary"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-10 bg-gray-50 background-pattern border-b-2 border-gray-900 relative">
+            <div class="mx-auto max-w-7xl px-6 lg:px-8">
+                <div class="clock-panel">
+                    <h3 class="clock-eyebrow">[ 成立时间 ]</h3>
+                    <div class="clock" id="clock" role="timer">
+                        <div class="clock-unit">
+                            <span class="clock-num" data-slot="days">00</span>
+                            <span class="clock-label">天</span>
+                        </div>
+                        <div class="clock-unit">
+                            <span class="clock-num" data-slot="hours">00</span>
+                            <span class="clock-label">时</span>
+                        </div>
+                        <div class="clock-unit">
+                            <span class="clock-num" data-slot="mins">00</span>
+                            <span class="clock-label">分</span>
+                        </div>
+                        <div class="clock-unit">
+                            <span class="clock-num" data-slot="secs">00</span>
+                            <span class="clock-label">秒</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-footer-bg text-gray-900 border-t-4 border-brand-cyan">
+        <div class="mx-auto max-w-7xl px-6 py-16 lg:px-8 flex flex-col md:flex-row justify-between items-start gap-8">
+            <div class="max-w-md">
+                <span class="text-2xl font-black tracking-tighter text-gray-900 uppercase font-orbitron cursor-default">
+                    BEAN Dev Team
+                </span>
+                <p class="mt-4 text-sm text-gray-700">
+                    <span>合作伙伴：</span>
+                    <span class="font-bold">暂无</span>
+                </p>
+            </div>
+            <div class="text-sm text-gray-600">
+                <span>联系邮箱：</span>
+                <span class="font-mono">暂无</span>
+            </div>
+        </div>
+
+        <div class="mx-auto max-w-7xl px-6 py-8 lg:px-8 border-t border-gray-200 flex flex-col items-center sm:flex-row sm:justify-between gap-4">
+            <p class="text-xs font-mono text-gray-500">©2027 豆子开发组</p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
