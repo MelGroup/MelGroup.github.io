@@ -1,0 +1,278 @@
+:root {
+    --ink: #0b1220;
+    --blue-800: #002e7a;
+    --blue-700: #0047bb;
+    --blue-600: #0b5ad6;
+    --blue-500: #1b6be0;
+    --blue-400: #4b8bf5;
+    --blue-50: #f2f7ff;
+    --font-display: 'Orbitron', sans-serif;
+    --font-body: 'Poppins', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;
+    --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+    --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+::selection {
+    background-color: var(--blue-400);
+    color: #ffffff;
+}
+
+.hard-shadow-brand {
+    box-shadow: 4px 4px 0px 0px var(--blue-700);
+}
+
+.hard-shadow-sm {
+    box-shadow: 2px 2px 0px 0px rgba(0,0,0,0.9);
+}
+
+.btn-hard {
+    border-width: 2px;
+    border-color: #1a1a2e;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+    padding-top: 0.625rem;
+    padding-bottom: 0.625rem;
+    font-weight: 700;
+    transition-property: all;
+    transition-duration: 150ms;
+    position: relative;
+    display: inline-block;
+    box-shadow: 2px 2px 0px 0px rgba(0,0,0,0.9);
+}
+
+.btn-hard:active {
+    transform: translate(2px, 2px);
+    box-shadow: none;
+}
+
+.product-card {
+    border-width: 2px;
+    border-color: #1a1a2e;
+    background-color: white;
+    padding: 1.5rem;
+    transition-property: all;
+    transition-duration: 300ms;
+}
+
+.product-card:hover {
+    transform: translateY(-0.5rem);
+    box-shadow: 4px 4px 0px 0px var(--blue-700);
+}
+
+.background-pattern {
+    background-image: linear-gradient(to right,#80808012 1px,transparent 1px),linear-gradient(to bottom,#80808012 1px,transparent 1px);
+    background-size: 24px 24px;
+}
+
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 800;
+    background: rgba(255, 255, 255, 0.86);
+    backdrop-filter: blur(12px) saturate(1.4);
+    -webkit-backdrop-filter: blur(12px) saturate(1.4);
+    border-bottom: 2px solid var(--ink);
+}
+
+.header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    max-width: 1200px;
+    margin-inline: auto;
+    padding: 0.9rem clamp(1.25rem, 4vw, 3rem);
+}
+
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-family: var(--font-display);
+    font-weight: 900;
+    font-size: clamp(1.05rem, 3.6vw, 1.4rem);
+    letter-spacing: -0.01em;
+    line-height: 1;
+}
+
+.brand-text {
+    display: inline-flex;
+    align-items: center;
+    white-space: nowrap;
+}
+
+.brand-mark {
+    width: auto;
+    height: 0.92em;
+}
+
+.header-meta {
+    display: none;
+    align-items: center;
+    gap: 0.5rem;
+    font-family: var(--font-mono);
+    font-size: 0.68rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+}
+
+@media (min-width: 640px) {
+    .header-meta {
+        display: inline-flex;
+    }
+}
+
+.dot-live {
+    width: 8px;
+    height: 8px;
+    flex: none;
+    border-radius: 50%;
+    background: var(--blue-500);
+    box-shadow: 0 0 0 0 rgba(27, 107, 224, 0.55);
+    animation: pulse 2s var(--ease-out) infinite;
+}
+
+@keyframes pulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(27, 107, 224, 0.5);
+    }
+    70% {
+        box-shadow: 0 0 0 9px rgba(27, 107, 224, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(27, 107, 224, 0);
+    }
+}
+
+.hero-title {
+    font-family: var(--font-display);
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: -0.02em;
+    line-height: 1.06;
+    color: var(--blue-800);
+    font-size: clamp(1.7rem, 5.6vw, 3.9rem);
+    max-width: 100%;
+}
+
+@media (max-width: 680px) {
+    .hero-title {
+        font-size: 7.2vw;
+        letter-spacing: -0.032em;
+    }
+}
+
+.hero-title-line {
+    display: block;
+    white-space: nowrap;
+}
+
+.hero-title-line--cn {
+    color: var(--blue-700);
+    margin-top: 0.16em;
+    font-size: 0.9em;
+    letter-spacing: 0.01em;
+    white-space: normal;
+}
+
+.char {
+    display: inline-block;
+    transform-origin: 50% 90%;
+    opacity: 0;
+    transform: translateY(0.42em) rotate(7deg) scale(0.9);
+    transition: opacity 0.6s var(--ease-out), transform 0.75s var(--ease-spring);
+    transition-delay: calc(var(--i, 0) * 26ms);
+}
+
+.hero-title.in .char {
+    opacity: 1;
+    transform: none;
+}
+
+.hero-title .char--space {
+    width: 0.28em;
+}
+
+.clock-panel {
+    max-width: 42rem;
+    margin-inline: auto;
+    padding: clamp(0.9rem, 2.6vw, 1.5rem) clamp(1.2rem, 4vw, 2.2rem);
+    background: var(--blue-50);
+    border: 3px solid var(--ink);
+    text-align: center;
+    transition: transform 0.5s var(--ease-spring), box-shadow 0.5s var(--ease-out);
+}
+
+.clock-panel:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 22px 44px -24px rgba(0, 71, 187, 0.6);
+}
+
+.clock-eyebrow {
+    font-family: var(--font-mono);
+    font-size: 0.62rem;
+    font-weight: 700;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--blue-600);
+    margin-bottom: 0.6rem;
+}
+
+.clock {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: baseline;
+    justify-content: center;
+    gap: clamp(0.35rem, 1.6vw, 1.1rem);
+    font-family: var(--font-display);
+    font-weight: 900;
+    font-size: clamp(1.1rem, 3.6vw, 2rem);
+    line-height: 1;
+    color: var(--blue-800);
+    letter-spacing: -0.01em;
+}
+
+.clock-unit {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 0.24em;
+}
+
+.clock-label {
+    font-family: var(--font-body);
+    font-size: 0.52em;
+    font-weight: 700;
+    color: var(--blue-600);
+    letter-spacing: 0.02em;
+}
+
+.clock-num {
+    display: inline-flex;
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: 'tnum' 1;
+}
+
+.digit {
+    display: block;
+    height: 1em;
+    overflow: hidden;
+    width: 0.88em;
+    text-align: center;
+}
+
+.digit-roll {
+    display: flex;
+    flex-direction: column;
+    --step: 1em;
+    transform: translateY(calc(-1 * var(--d, 0) * var(--step)));
+    transition: transform 0.55s var(--ease-spring);
+    will-change: transform;
+}
+
+.digit-roll > span {
+    display: block;
+    height: var(--step);
+    line-height: var(--step);
+    text-align: center;
+}
